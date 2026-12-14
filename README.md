@@ -1,1 +1,1 @@
-# CV-projects
+# CV-project 1 , ghost mode
